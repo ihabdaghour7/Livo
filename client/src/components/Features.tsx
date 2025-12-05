@@ -25,14 +25,14 @@ const features = [
 
 export default function Features() {
   return (
-    <section className="py-24 md:py-32 bg-gradient-to-b from-white to-[#F8F7F4]">
+    <section className="py-24 md:py-32 bg-gradient-to-b from-[#0D0D0D] to-[#1A1A1A]">
       <div className="container">
         {/* Section Header */}
         <div className="text-center mb-16">
-          <h2 className="text-5xl md:text-6xl font-900 text-[#0D0D0D] mb-6">
+          <h2 className="text-5xl md:text-6xl text-white mb-6" style={{ fontWeight: 900 }}>
             Why Choose LIVO
           </h2>
-          <p className="text-xl text-gray-600 max-w-2xl mx-auto">
+          <p className="text-xl text-gray-300 max-w-2xl mx-auto">
             A revolutionary approach to personalized hydration that combines simplicity, wellness, and sustainability
           </p>
         </div>
@@ -44,17 +44,17 @@ export default function Features() {
             return (
               <div
                 key={index}
-                className="glass p-8 hover:shadow-xl transition-all duration-300 hover:-translate-y-1"
+                className="glass p-8 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border border-[#D4AF37]/20 bg-[#1A1A1A]/50"
               >
                 <div className="mb-6">
-                  <div className="w-12 h-12 bg-[#7FFF00] rounded-lg flex items-center justify-center">
+                  <div className="w-12 h-12 bg-[#D4AF37] rounded-lg flex items-center justify-center">
                     <Icon className="w-6 h-6 text-[#0D0D0D]" />
                   </div>
                 </div>
-                <h3 className="text-xl font-700 text-[#0D0D0D] mb-3">
+                <h3 className="text-xl font-bold text-[#D4AF37] mb-3">
                   {feature.title}
                 </h3>
-                <p className="text-gray-600 leading-relaxed">
+                <p className="text-gray-300 leading-relaxed">
                   {feature.description}
                 </p>
               </div>
